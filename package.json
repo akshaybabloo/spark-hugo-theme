@@ -28,7 +28,7 @@
 	"dependencies": {
 		"@algolia/client-search": "^5.56.0",
 		"@microsoft/clarity": "^1.0.2",
-		"animejs": "^4.5.0",
+		"animejs": "^5.0.0",
 		"firacode": "^6.2.0",
 		"video.js": "^8.24.0",
 		"vue": "^3.5.41"
