@@ -20,7 +20,7 @@
 		"gulp": "^5.0.1",
 		"gulp-cli": "^3.1.0",
 		"postcss": "^8.5.26",
-		"sass": "^1.102.0",
+		"sass": "^2.2.0",
 		"tailwindcss": "^4.3.3",
 		"typescript": "^6.0.3",
 		"vite": "^8.2.1"
