@@ -12,25 +12,25 @@
 		"fmt": "biome format --write"
 	},
 	"devDependencies": {
-		"@biomejs/biome": "^2.5.8",
+		"@biomejs/biome": "^2.6.12",
 		"@tailwindcss/forms": "^0.5.11",
-		"@tailwindcss/postcss": "^4.3.3",
+		"@tailwindcss/postcss": "^4.3.5",
 		"@tailwindcss/typography": "^0.5.20",
-		"@tailwindcss/vite": "^4.3.3",
+		"@tailwindcss/vite": "^4.3.5",
 		"gulp": "^5.0.1",
 		"gulp-cli": "^3.1.0",
-		"postcss": "^8.5.26",
-		"sass": "^1.102.0",
-		"tailwindcss": "^4.3.3",
+		"postcss": "^8.5.35",
+		"sass": "^2.3.0",
+		"tailwindcss": "^4.3.5",
 		"typescript": "^6.0.3",
-		"vite": "^8.2.1"
+		"vite": "^8.4.6"
 	},
 	"dependencies": {
-		"@algolia/client-search": "^5.56.0",
+		"@algolia/client-search": "^5.68.0",
 		"@microsoft/clarity": "^1.0.2",
 		"animejs": "^4.5.0",
 		"firacode": "^6.2.0",
 		"video.js": "^8.24.0",
-		"vue": "^3.5.41"
+		"vue": "^3.5.48"
 	}
 }
